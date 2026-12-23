@@ -1,0 +1,14 @@
+.stMainBlockContainer {max-width: 55rem; padding-top: 3.7rem}
+.intro {padding:clamp(18px,4vw,44px) 0 6px}
+.intro small {font-weight:700; letter-spacing:.16em; color:var(--primary-color)}
+.intro h1 {font:normal clamp(2.2rem,5vw,4rem)/1.12 Georgia,serif;letter-spacing:-.048em;padding:14px 0 0}
+.stMain [data-testid="stColumn"] button {justify-content:flex-start;text-align:left;background:var(--secondary-background-color);border:1px solid #81958c55;border-radius:17px;min-height:105px;padding:17px 20px}
+.stMain [data-testid="stColumn"] button strong {color:var(--primary-color)}
+.stMain [data-testid="stColumn"] button:hover {background:#38a8941a;border-color:var(--primary-color)}
+[data-testid="stChatInput"] {border-radius:22px;box-shadow:0 5px 24px #123c3010}
+[data-testid="stChatMessage"] {border-radius:16px;padding:1.1rem}
+[data-testid="stSidebar"] h2 {font: bold 1.55rem Georgia,serif;letter-spacing:-.04em}
+.intro h1 {margin:12px 0 4px!important;padding:0!important}
+.stMain [data-testid="stColumn"] button p {text-align:left;width:100%}
+.stMain [data-testid="stColumn"] button strong {display:block;font-size:1.1rem;margin-bottom:.4rem}
+.stMain [data-testid="stColumn"] button > div {width:100%}
